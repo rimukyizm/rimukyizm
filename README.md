@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0A0A0D,55:2A2113,100:D6B67A&text=%E2%9C%B6%20%C5%81%20I%20G%20H%20T%20%E2%9C%B6&fontColor=F0D6A0&fontSize=58&fontAlignY=38&desc=Nova%20%C2%B7%20masa%C3%BCst%C3%BC%20uygulamalar%C4%B1%20%26%20Discord%20ara%C3%A7lar%C4%B1&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="Nova ✶ Light"/>
+<img src="assets/banner.svg" width="100%" alt="Nova ✶ Light"/>
 
 <a href="https://github.com/rimukyizm">
   <img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=600&size=20&duration=3200&pause=900&color=D6B67A&center=true&vCenter=true&width=560&lines=Merhaba%2C+ben+Nova+%E2%9C%B6;Yerel+(native)+Windows+uygulamalar%C4%B1+yap%C4%B1yorum;Discord+i%C3%A7in+premium+ara%C3%A7lar;Az+RAM%2C+%C3%A7ok+estetik+%E2%9C%A8" alt="typing"/>
@@ -59,7 +59,7 @@ Kendi Discord hesabın için tamamen özelleştirilebilir Rich Presence uygulama
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:D6B67A,45:2A2113,100:0A0A0D" width="100%" alt=""/>
+<img src="assets/footer.svg" width="100%" alt=""/>
 
 <sub>✶ yıldızların arasında ✶</sub>
 
