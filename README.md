@@ -13,8 +13,7 @@
 ### ✶ Hakkımda
 
 - 🌙 Takma adım **Nova** — yaptığım her şeyin adı da genelde bundan geliyor.
-- 🖥️ Electron yerine **gerçek, yerel** masaüstü uygulamalarını seviyorum: hızlı açılan, az RAM yiyen, göze hoş gelen.
-- 🎧 **YouTube Music** dinlerken dinlediğim şarkıyı Discord'da göstermek istedim, bu yüzden onu da Nova'ya ekledim.
+- 🖥️ hızlı açılan, az RAM yiyen, göze hoş gelen uygulamalar yapmaya çalışıyorum.
 - 🎨 Karanlık tema, altın detaylar ve anime estetiği benim tarzım.
 - 🇹🇷 Türkçe projeler, Türkçe arayüzler.
 
@@ -32,7 +31,7 @@ Kendi Discord hesabın için tamamen özelleştirilebilir Rich Presence uygulama
 
 - Sınırsız profil, canlı değişkenler (`{saat}`, `{sure}`, `{kullanici}`…)
 - **YouTube Music** paylaşımı: kapak, sanatçı, ilerleme çubuğu
-- Tepside ~11 MB RAM, otomatik güncelleme, tek tık kurulum
+- Arkada ~11 MB RAM, otomatik güncelleme, tek tık kurulum
 
 [**⬇ İndir**](https://github.com/rimukyizm/nova/releases/latest/download/Nova-win-Setup.exe) · [Kaynak kod](https://github.com/rimukyizm/nova)
 
